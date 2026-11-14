@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Reference solutions stay on the instructor's machine: this repo is public on GitHub Pages.
+solutions/

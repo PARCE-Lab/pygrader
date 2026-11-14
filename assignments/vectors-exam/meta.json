@@ -1,0 +1,9 @@
+{
+  "title": "Vectors and Rotations",
+  "type": "exam",
+  "course": "EGMN 405",
+  "summary": "NumPy vectors and 2-D rotation matrices.",
+  "submissionFile": "vectors.py",
+  "timeLimit": 45,
+  "order": 3
+}
