@@ -58,3 +58,4 @@ export function downloadText(filename, text, type = 'text/x-python') {
   link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+
